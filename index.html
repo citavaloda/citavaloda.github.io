@@ -92,89 +92,6 @@
             display: block;
         }
 
-        @keyframes heartPulse {
-            0%, 100% {
-                transform: scale(1);
-            }
-            50% {
-                transform: scale(1.18);
-            }
-        }
-
-        .ziedot-menu-link {
-            display: inline-flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 18px;
-            padding: 12px 20px;
-            border-radius: 12px;
-            text-decoration: none;
-            background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
-            color: #ffffff;
-            box-shadow: 0 6px 16px rgba(0, 123, 255, 0.25);
-            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, filter 0.35s ease;
-        }
-
-        .ziedot-menu-link:hover {
-            transform: translateY(-3px) scale(1.02);
-            box-shadow: 0 10px 24px rgba(0, 123, 255, 0.38);
-            filter: brightness(1.06);
-        }
-
-        .ziedot-menu-left {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-        .ziedot-heart {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 36px;
-            height: 36px;
-            border-radius: 50%;
-            background: rgba(255, 255, 255, 0.2);
-            color: #ffccd5;
-            font-size: 1.1rem;
-            transition: transform 0.3s ease, background-color 0.3s ease;
-        }
-
-        .ziedot-menu-link:hover .ziedot-heart {
-            animation: heartPulse 0.8s ease infinite;
-            background: rgba(255, 255, 255, 0.28);
-            color: #ffffff;
-        }
-
-        .ziedot-text-group {
-            display: flex;
-            flex-direction: column;
-            text-align: left;
-        }
-
-        .ziedot-title {
-            font-size: 1.1rem;
-            font-weight: 700;
-            color: #ffffff;
-            line-height: 1.2;
-        }
-
-        .ziedot-subtitle {
-            font-size: 0.8rem;
-            color: rgba(255, 255, 255, 0.85);
-            margin-top: 2px;
-        }
-
-        .ziedot-arrow {
-            font-size: 1.1rem;
-            color: #ffffff;
-            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
-        }
-
-        .ziedot-menu-link:hover .ziedot-arrow {
-            transform: translateX(5px);
-        }
-
         .logo3ps-link {
             display: block;
             width: 150pt;
@@ -348,19 +265,6 @@
             box-shadow: 0 4px 12px rgba(0, 123, 255, 0.22);
         }
 
-        .site-footer {
-            max-width: 1600px;
-            width: 100%;
-            margin-top: 20px;
-            padding: 16px 24px;
-            text-align: center;
-            color: rgba(255, 255, 255, 0.85);
-            font-size: 0.95rem;
-            box-sizing: border-box;
-            animation: fadeInUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
-            animation-delay: 0.32s;
-        }
-
         .Title {
             margin-top: 25pt;
             font-size: 24px;
@@ -450,16 +354,6 @@
 <body>
     <div class="logo-container">
         <a href="index.html" class="main-logo-link" title="Cita Valoda"><img src="logo.png" alt="Cita Valoda"></a>
-        <a href="https://www.paypal.com/donate/?hosted_button_id=JAAWMHKELBXJQ" target="_blank" rel="noopener noreferrer" class="ziedot-menu-link" title="PayPal - Drošākais un vienkāršākais veids, kā ziedot tiešsaistē!">
-            <span class="ziedot-menu-left">
-                <span class="ziedot-heart">❤</span>
-                <span class="ziedot-text-group">
-                    <span class="ziedot-title">Ziedot</span>
-                    <span class="ziedot-subtitle">Jūsu ziedojumi palīdz</span>
-                </span>
-            </span>
-            <span class="ziedot-arrow">➜</span>
-        </a>
     </div>
 <div class="container">
     <div class="panelis-container">
@@ -475,13 +369,6 @@
     </div>
 </div>
 
-<footer class="site-footer">
-    &copy; <span id="copyright-year">2026</span> Cita Valoda. Visas tiesības aizsargātas.
-</footer>
-
-<script>
-    document.getElementById('copyright-year').textContent = new Date().getFullYear();
-</script>
 <script src="menu.js"></script>
 </body>
 </html>
