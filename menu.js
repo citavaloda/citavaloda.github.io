@@ -104,7 +104,7 @@
                             </div>
                         </details>
                         <details class="dropdown sub-dropdown">
-                            <summary><h2>8. Kārlis Kazāks</h2></summary>
+                            <summary><h2>8. Imants Lasmanis</h2></summary>
                             <div class="dropdown-content">
                                 <a href="video_55.html">1. 1 daļa</a>
                                 <a href="video_56.html">2. 2 daļa</a>
